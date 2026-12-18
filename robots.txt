@@ -1,0 +1,4 @@
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://mohmmedmoktar0920250264-lang.github.io/sitemap.xml
